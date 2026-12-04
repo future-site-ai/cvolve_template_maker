@@ -16,7 +16,7 @@ services:
       dockerfile: cvolve_template_maker/docker/Dockerfile
     image: cvolve-template-maker
     ports:
-      - "${MAKER_PORT:-8090}:80"
+      - "127.0.0.1:${MAKER_PORT:-8090}:80"
     depends_on:
       database:
         condition: service_healthy
